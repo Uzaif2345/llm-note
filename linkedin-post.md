@@ -1,4 +1,4 @@
-Day 1 of my daily build series — and the problem I picked is one every AI feature hits sooner or later: the LLM call fails.
+The problem I picked for today's build is one every AI feature hits sooner or later: the LLM call fails.
 
 Rate limit. Timeout. A provider goes down. A toy script just crashes there.
 
@@ -16,7 +16,5 @@ What it does:
 The whole thing is Python standard library: no frameworks, no pip installs.
 
 Why I built it this way: most real AI engineering isn't the prompt — it's what happens around the call when things go wrong. Retries, fallbacks, logs and costs come before clever models.
-
-Day 2 tomorrow.
 
 #BuildInPublic #Python #LLM #AI #SoftwareEngineering
