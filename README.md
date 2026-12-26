@@ -6,7 +6,7 @@ Each folder is self-contained: a README that explains what it is and what it tea
 
 | Day | Project | What it does |
 | --- | --- | --- |
-| 1 | [llm-note](day-01-first-llm-call/) | Ask an LLM from the terminal and save the answer as a Markdown note |
+| 1 | [llm-note](day-01-first-llm-call/) | A resilient LLM client + searchable note notebook: retries, provider fallback, call log in SQLite |
 
 ## Running any project
 
